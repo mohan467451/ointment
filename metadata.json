@@ -1,0 +1,5 @@
+{
+  "name": "Copy of ReviewPulse AI",
+  "description": "An intelligent product review platform that uses Gemini AI to analyze customer feedback, providing automated sentiment analysis, verified ratings, and insightful dashboards while enforcing word limits for concise feedback.",
+  "requestFramePermissions": []
+}
